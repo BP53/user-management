@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "name": "Alice",
+    "username": "alice@mail.co",
+    "password": "pass"
+  },
+  "standard": {
+    "name": "Bob",
+    "username": "bob@mail.co",
+    "password": "pass"
+  },
+  "extra": {
+    "name": "John",
+    "username": "John.Doe@mail.co",
+    "password": "pass"
+  }
+}

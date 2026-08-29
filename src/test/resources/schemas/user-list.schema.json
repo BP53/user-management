@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["name", "username", "authorities"],
+    "properties": {
+      "name": { "type": "string" },
+      "username": { "type": "string" },
+      "authorities": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["authority"],
+          "properties": {
+            "authority": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
